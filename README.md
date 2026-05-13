@@ -1,8 +1,12 @@
-# 👋 Olá, este é o meu novo perfil sou Evanilson Caconda
+# 👋 Olá, eu sou Evanilson Caconda
 
-💻 Desenvolvedor em formação, com foco em **Python**, automação de processos e análise de dados. 
+💻 Desenvolvedor em formação, com foco em **Python**, automação de processos e análise de dados.
+
 💻 C#
+
 📊 Experiência em finanças, processos administrativos e modelagem de negócios.  
+
+
 🚀 Apaixonado por tecnologia, produtividade e soluções inteligentes.
 
 
@@ -14,7 +18,11 @@
 ---
 
 <div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+</div>
+
+<div style="display: inline_block"><br>
+  <img align="center" alt="Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
 </div>
   
   ##
